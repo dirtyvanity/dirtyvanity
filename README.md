@@ -11,6 +11,9 @@ Fixes I've contributed upstream, newest first. [All my upstream PRs →](https:/
 <!-- merged-prs:start -->
 | Merged | Project | Pull request | What it fixes |
 |---|---|---|---|
+| 2026-12-07 | dbatools | [#10910](https://github.com/dataplat/dbatools/pull/10910) | `Remove-DbaAgentJob` can remove a job whose name has Unicode characters, and no longer drops a different job whose name differs only by an apostrophe. |
+| 2026-12-07 | dbatools | [#10913](https://github.com/dataplat/dbatools/pull/10913) | `Find-DbaSimilarTable` finds the right table when `-SchemaName` or `-TableName` has Unicode characters. |
+| 2026-12-07 | bazel-lib | [#1322](https://github.com/bazel-contrib/bazel-lib/pull/1322) | `write_source_file` updaters work under `rules_multirun` and `bazel run --run_in_cwd`, instead of failing with "File exists". |
 | 2026-12-06 | Kia UVO / Hyundai Bluelink (Home Assistant) | [#2160](https://github.com/Hyundai-Kia-Connect/kia_uvo/pull/2160) | The 30-day energy consumption sensor can now be shown in mi/kWh, km/kWh or kWh/100km. |
 | 2026-12-06 | EF Core Power Tools | [#3580](https://github.com/ErikEJ/EFCorePowerTools/pull/3580) | Reverse engineering a PostgreSQL database can now map pgvector `vector` columns, with a new opt-in option. |
 | 2026-12-06 | EF Core Power Tools | [#3582](https://github.com/ErikEJ/EFCorePowerTools/pull/3582) | Reverse engineering SQL Server 2012 and 2014 databases no longer fails with "Invalid column name 'temporal_type'". |
