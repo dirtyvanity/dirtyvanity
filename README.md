@@ -1,7 +1,5 @@
 # dirtyvanity
 
-one more side project away from done.
-
 I build data systems for a living: SQL Server, C#, PowerShell, and a lot of validation logic. The work only counts if the data comes out right.
 
 Most of my side projects are private tools for my own home and gear. The public part runs through [dirtyvanity PBC](https://github.com/dirtyvanity-PBC). It makes small, tested fixes to open-source projects, built with Claude agents and reviewed before they open. [How the work is made →](https://github.com/dirtyvanity-PBC)
