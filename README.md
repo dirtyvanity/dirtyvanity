@@ -1,6 +1,14 @@
+# dirtyvanity
+
+one more side project away from done.
+
+I build data systems for a living: SQL Server, C#, PowerShell, and a lot of validation logic. The work only counts if the data comes out right.
+
+Most of my side projects are private tools for my own home and gear. The public part runs through [dirtyvanity PBC](https://github.com/dirtyvanity-PBC). It makes small, tested fixes to open-source projects, built with Claude agents and reviewed before they open. [How the work is made →](https://github.com/dirtyvanity-PBC)
+
 ### Merged open-source contributions
 
-Fixes I've contributed upstream, newest first.
+Fixes I've contributed upstream, newest first. [All my upstream PRs →](https://github.com/search?q=is%3Apr+author%3Adirtyvanity+-user%3Adirtyvanity+-org%3Adirtyvanity-PBC&type=pullrequests)
 
 <!-- merged-prs:start -->
 | Merged | Project | Pull request | What it fixes |
