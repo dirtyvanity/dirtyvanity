@@ -11,6 +11,7 @@ Fixes I've contributed upstream, newest first. [All my upstream PRs →](https:/
 <!-- merged-prs:start -->
 | Pull request | What it fixes |
 |---|---|
+| [SqlServerDsc #2499](https://github.com/dsccommunity/SqlServerDsc/pull/2499) | SqlSetup skips Analysis Services when not wanted |
 | [dbt-sqlserver #940](https://github.com/dbt-msft/dbt-sqlserver/pull/940) | Give hard_deletes new_record markers a unique dbt_scd_id |
 | [pylint #11936](https://github.com/pylint-dev/pylint/pull/11936) | Speed up the spelling checker |
 | [dbatools #10910](https://github.com/dataplat/dbatools/pull/10910) | Removes agent jobs with Unicode names safely |
