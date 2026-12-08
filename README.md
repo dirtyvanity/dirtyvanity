@@ -11,6 +11,7 @@ Fixes made by Claude agents under my direction, newest first. [All my upstream P
 <!-- merged-prs:start -->
 | Pull request | What it fixes |
 |---|---|
+| [gitea #40688](https://github.com/go-gitea/gitea/pull/40688) | Avoid quadratic label count checks in repo stats |
 | [myPyllant #173](https://github.com/signalkraft/myPyllant/pull/173) | Send holiday and cooling dates in UTC |
 | [SqlServerDsc #2501](https://github.com/dsccommunity/SqlServerDsc/pull/2501) | SqlSetup detects Replication when its state reads 2 |
 | [myPyllant #172](https://github.com/signalkraft/myPyllant/pull/172) | Unknown Vaillant system types no longer crash loading |
