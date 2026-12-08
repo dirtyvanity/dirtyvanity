@@ -6,7 +6,7 @@ Most of my side projects are private tools for my own home and gear. The public 
 
 ### Merged open-source contributions
 
-Fixes I've contributed upstream, newest first. [All my upstream PRs →](https://github.com/search?q=is%3Apr+author%3Adirtyvanity+-user%3Adirtyvanity+-org%3Adirtyvanity-PBC&type=pullrequests)
+Fixes made by Claude agents under my direction, newest first. [All my upstream PRs →](https://github.com/search?q=is%3Apr+author%3Adirtyvanity+-user%3Adirtyvanity+-org%3Adirtyvanity-PBC&type=pullrequests)
 
 <!-- merged-prs:start -->
 | Pull request | What it fixes |
