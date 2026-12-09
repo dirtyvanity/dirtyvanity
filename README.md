@@ -6,8 +6,6 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 
 ### Merged upstream
 
-What each fix changed, newest first.
-
 <!-- merged-prs:start -->
 <a href="https://dirtyvanity-pbc.github.io/oss-contributions/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://dirtyvanity-pbc.github.io/oss-contributions/lifecycle-dark.svg">
