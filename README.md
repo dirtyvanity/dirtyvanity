@@ -2,11 +2,11 @@
 
 I build data systems for a living: SQL Server, C#, PowerShell, and a lot of validation logic. The work only counts if the data comes out right.
 
-Most of my side projects are private tools for my own home and gear. The public part runs through [dirtyvanity PBC](https://github.com/dirtyvanity-PBC). It makes small, tested fixes to open-source projects, built with Claude agents and reviewed before they open. [How the work is made →](https://github.com/dirtyvanity-PBC)
+In open source I fix bugs and speed things up, mostly around SQL Server, .NET, PowerShell and Home Assistant. Claude, an AI agent, does much of the work: finding the cause, writing the fix and its tests, and often replying in review. I set the direction, oversee the work, and I'm accountable for it.
 
-### Merged open-source contributions
+### Merged upstream
 
-Fixes made by Claude agents under my direction, newest first. [All my upstream PRs →](https://github.com/search?q=is%3Apr+author%3Adirtyvanity+-user%3Adirtyvanity+-org%3Adirtyvanity-PBC&type=pullrequests)
+What each fix changed, newest first.
 
 <!-- merged-prs:start -->
 <a href="https://dirtyvanity-pbc.github.io/oss-contributions/"><picture>
@@ -16,7 +16,7 @@ Fixes made by Claude agents under my direction, newest first. [All my upstream P
 
 | Pull request | What changed |
 |---|---|
-| [toolchains_llvm #973](https://github.com/bazel-contrib/toolchains_llvm/pull/973) | Keep the last argument of a response file … |
+| [toolchains_llvm #973](https://github.com/bazel-contrib/toolchains_llvm/pull/973) | Clang no longer drops the last argument from response files |
 | [gitea #40688](https://github.com/go-gitea/gitea/pull/40688) | Label count check 36 s to 0.12 s on PostgreSQL |
 | [myPyllant #173](https://github.com/signalkraft/myPyllant/pull/173) | Vaillant holidays and cooling start at the right local time |
 | [SqlServerDsc #2501](https://github.com/dsccommunity/SqlServerDsc/pull/2501) | SqlSetup sees Replication on failover clusters |
@@ -34,3 +34,5 @@ Fixes made by Claude agents under my direction, newest first. [All my upstream P
 | [dbatools #10905](https://github.com/dataplat/dbatools/pull/10905) | Removing agent jobs no longer outputs a stray -1 |
 | [Pester #3093](https://github.com/pester/Pester/pull/3093) | Mocks keep nested properties through Select-Object |
 <!-- merged-prs:end -->
+
+Every pull request says what part AI played. [How the work is made](https://github.com/dirtyvanity-PBC) · [Every PR, misses included](https://dirtyvanity-pbc.github.io/oss-contributions/) · [All my upstream PRs](https://github.com/search?q=is%3Apr+author%3Adirtyvanity+-user%3Adirtyvanity+-org%3Adirtyvanity-PBC&type=pullrequests)
