@@ -7,11 +7,12 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 ### Merged upstream
 
 <!-- merged-prs:start -->
-24 merged pull requests at 13 projects, best-known first.
+26 merged pull requests at 14 projects, best-known first.
 
 | Pull request | What changed |
 |---|---|
 | [Gitea #40688](https://github.com/go-gitea/gitea/pull/40688) | Label count check 36 s to 0.12 s on PostgreSQL |
+| [OrchardCore #20444](https://github.com/OrchardCMS/OrchardCore/pull/20444) | Fix shortcode picker category filtering for shortcodes without … |
 | [pylint #11936](https://github.com/pylint-dev/pylint/pull/11936) | Spelling checker about 2× faster, same output |
 | [Pester #3093](https://github.com/pester/Pester/pull/3093) | Mocks keep nested properties through Select-Object |
 | [dbatools #10910](https://github.com/dataplat/dbatools/pull/10910) | Unicode job names no longer remove the wrong agent job |
@@ -23,6 +24,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 | [Kia UVO #2160](https://github.com/Hyundai-Kia-Connect/kia_uvo/pull/2160) | Energy sensor can show mi/kWh and other units |
 | [SqlServerDsc #2501](https://github.com/dsccommunity/SqlServerDsc/pull/2501) | SqlSetup sees Replication on failover clusters |
 | [SqlServerDsc #2499](https://github.com/dsccommunity/SqlServerDsc/pull/2499) | SqlSetup works when unused Analysis Services is stopped |
+| [toolchains_llvm #972](https://github.com/bazel-contrib/toolchains_llvm/pull/972) | Add c_standard attribute for the C language standard |
 | [toolchains_llvm #973](https://github.com/bazel-contrib/toolchains_llvm/pull/973) | Clang no longer drops the last argument from response files |
 | [dbt-sqlserver #940](https://github.com/dbt-msft/dbt-sqlserver/pull/940) | Snapshot delete records get their own unique ID |
 | [bazel-lib #1324](https://github.com/bazel-contrib/bazel-lib/pull/1324) | diff_test prints failure messages instead of running them as shell |
