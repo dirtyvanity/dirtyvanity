@@ -7,7 +7,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 ### Merged upstream
 
 <!-- merged-prs:start -->
-27 merged pull requests at 15 projects, best-known first.
+28 merged pull requests at 15 projects, best-known first.
 
 | Pull request | What changed | Merged |
 |---|---|---|
@@ -33,6 +33,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 | [rules_py #1727](https://github.com/aspect-build/rules_py/pull/1727) | Python test targets can override default pytest args | Dec 9 · 1 day |
 | [myPyllant #173](https://github.com/signalkraft/myPyllant/pull/173) | Vaillant holidays and cooling start at the right local time | Dec 8 · 2 days |
 | [myPyllant #172](https://github.com/signalkraft/myPyllant/pull/172) | Unknown Vaillant system types no longer break loading | Dec 8 · 2 days |
+| [featrs #468](https://github.com/featrs/featrs/pull/468) | Clear fitted state when builders run after fit | Dec 9 · under a day |
 | [featrs #475](https://github.com/featrs/featrs/pull/475) | Spaced-token check runs only where it applies | Dec 9 · under a day |
 | [featrs #473](https://github.com/featrs/featrs/pull/473) | Joined n-grams no longer accept tokens with spaces | Dec 9 · under a day |
 | [featrs #471](https://github.com/featrs/featrs/pull/471) | Pipelines reject reordered input columns | Dec 9 · under a day |
