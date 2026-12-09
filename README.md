@@ -16,7 +16,7 @@ Fixes made by Claude agents under my direction, newest first. [All my upstream P
 
 | Pull request | What changed |
 |---|---|
-| [toolchains_llvm #973](https://github.com/bazel-contrib/toolchains_llvm/pull/973) | Keep the last argument of a response file … |
+| [toolchains_llvm #973](https://github.com/bazel-contrib/toolchains_llvm/pull/973) | Clang no longer drops the last argument from response files |
 | [gitea #40688](https://github.com/go-gitea/gitea/pull/40688) | Label count check 36 s to 0.12 s on PostgreSQL |
 | [myPyllant #173](https://github.com/signalkraft/myPyllant/pull/173) | Vaillant holidays and cooling start at the right local time |
 | [SqlServerDsc #2501](https://github.com/dsccommunity/SqlServerDsc/pull/2501) | SqlSetup sees Replication on failover clusters |
