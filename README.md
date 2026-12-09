@@ -16,6 +16,7 @@ What each fix changed, newest first.
 
 | Pull request | What changed |
 |---|---|
+| [featrs #473](https://github.com/featrs/featrs/pull/473) | Reject spaced WordRegex tokens when n-grams are joined |
 | [featrs #471](https://github.com/featrs/featrs/pull/471) | Reject reordered AutoPipeline input and validate feature_names_out |
 | [featrs #466](https://github.com/featrs/featrs/pull/466) | Keep singleton-label rows out of MI neighbour counts |
 | [featrs #469](https://github.com/featrs/featrs/pull/469) | Only suggest a scaler that: 1.08 s → 1.31 s |
