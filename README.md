@@ -16,6 +16,8 @@ What each fix changed, newest first.
 
 | Pull request | What changed |
 |---|---|
+| [featrs #466](https://github.com/featrs/featrs/pull/466) | Keep singleton-label rows out of MI neighbour counts |
+| [featrs #469](https://github.com/featrs/featrs/pull/469) | Only suggest a scaler that: 1.08 s → 1.31 s |
 | [rules_py #1727](https://github.com/aspect-build/rules_py/pull/1727) | Let callers override the default pytest args |
 | [bazel-lib #1324](https://github.com/bazel-contrib/bazel-lib/pull/1324) | Print failure_message literally instead of running it as … |
 | [toolchains_llvm #973](https://github.com/bazel-contrib/toolchains_llvm/pull/973) | Clang no longer drops the last argument from response files |
