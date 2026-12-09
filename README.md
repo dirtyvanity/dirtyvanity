@@ -2,7 +2,7 @@
 
 I build data systems for a living: SQL Server, C#, PowerShell, and a lot of validation logic. The work only counts if the data comes out right.
 
-In open source I fix bugs and speed things up, mostly around SQL Server, .NET, PowerShell and Home Assistant. Claude, an AI agent, does much of the work: finding the cause, writing the fix and its tests, and often replying in review. I set the direction, oversee the work, and I'm accountable for it.
+My open-source work is a personal effort, done on my own time and equipment. I fix bugs and speed things up, mostly in SQL Server, .NET and PowerShell tooling. Claude AI agents write the fixes under my direction: finding the cause, writing the fix and its tests, and often replying in review. I review the work and I'm accountable for it.
 
 ### Merged upstream
 
