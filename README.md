@@ -7,7 +7,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 ### Merged upstream
 
 <!-- merged-prs:start -->
-28 merged pull requests at 15 projects, best-known first.
+29 merged pull requests at 15 projects, best-known first.
 
 | Pull request | What changed | Merged |
 |---|---|---|
@@ -23,6 +23,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 | [EF Core Power Tools #3580](https://github.com/ErikEJ/EFCorePowerTools/pull/3580) | Scaffolding keeps pgvector columns from PostgreSQL | Dec 6 · under a day |
 | [EF Core Power Tools #3582](https://github.com/ErikEJ/EFCorePowerTools/pull/3582) | Scaffolding works with SQL Server 2012 and 2014 again | Dec 6 · under a day |
 | [Kia UVO #2160](https://github.com/Hyundai-Kia-Connect/kia_uvo/pull/2160) | Energy sensor can show mi/kWh and other units | Dec 6 · under a day |
+| [SqlServerDsc #2502](https://github.com/dsccommunity/SqlServerDsc/pull/2502) | Only connect to the Database Engine when SQLENGINE … | Dec 9 · 1 day |
 | [SqlServerDsc #2501](https://github.com/dsccommunity/SqlServerDsc/pull/2501) | SqlSetup sees Replication on failover clusters | Dec 8 · under a day |
 | [SqlServerDsc #2499](https://github.com/dsccommunity/SqlServerDsc/pull/2499) | SqlSetup works when unused Analysis Services is stopped | Dec 8 · under a day |
 | [toolchains_llvm #972](https://github.com/bazel-contrib/toolchains_llvm/pull/972) | Add c_standard attribute for the C language standard | Dec 9 · 1 day |
