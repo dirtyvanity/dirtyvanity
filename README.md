@@ -16,6 +16,8 @@ What each fix changed, newest first.
 
 | Pull request | What changed |
 |---|---|
+| [rules_py #1727](https://github.com/aspect-build/rules_py/pull/1727) | Let callers override the default pytest args |
+| [bazel-lib #1324](https://github.com/bazel-contrib/bazel-lib/pull/1324) | Print failure_message literally instead of running it as … |
 | [toolchains_llvm #973](https://github.com/bazel-contrib/toolchains_llvm/pull/973) | Clang no longer drops the last argument from response files |
 | [gitea #40688](https://github.com/go-gitea/gitea/pull/40688) | Label count check 36 s to 0.12 s on PostgreSQL |
 | [myPyllant #173](https://github.com/signalkraft/myPyllant/pull/173) | Vaillant holidays and cooling start at the right local time |
