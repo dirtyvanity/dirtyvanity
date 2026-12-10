@@ -7,7 +7,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 ### Merged upstream
 
 <!-- merged-prs:start -->
-32 merged pull requests at 17 projects, best-known first.
+33 merged pull requests at 18 projects, best-known first.
 
 | Pull request | What changed | Merged |
 |---|---|---|
@@ -25,6 +25,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 | [EF Core Power Tools #3580](https://github.com/ErikEJ/EFCorePowerTools/pull/3580) | Scaffolding keeps pgvector columns from PostgreSQL | Dec 6 · under a day |
 | [EF Core Power Tools #3582](https://github.com/ErikEJ/EFCorePowerTools/pull/3582) | Scaffolding works with SQL Server 2012 and 2014 again | Dec 6 · under a day |
 | [Kia UVO #2160](https://github.com/Hyundai-Kia-Connect/kia_uvo/pull/2160) | Energy sensor can show mi/kWh and other units | Dec 6 · under a day |
+| [octomind #361](https://github.com/Muvon/octomind/pull/361) | Reject an empty step role at validation time | Dec 10 · 1 day |
 | [SqlServerDsc #2507](https://github.com/dsccommunity/SqlServerDsc/pull/2507) | Return cluster values for an Analysis Services-only failover … | Dec 10 · 1 day |
 | [SqlServerDsc #2502](https://github.com/dsccommunity/SqlServerDsc/pull/2502) | Only connect to the Database Engine when SQLENGINE … | Dec 9 · 1 day |
 | [SqlServerDsc #2501](https://github.com/dsccommunity/SqlServerDsc/pull/2501) | SqlSetup sees Replication on failover clusters | Dec 8 · under a day |
