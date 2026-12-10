@@ -7,7 +7,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 ### Merged upstream
 
 <!-- merged-prs:start -->
-34 merged pull requests at 18 projects, best-known first.
+39 merged pull requests at 19 projects, best-known first.
 
 | Pull request | What changed | Merged |
 |---|---|---|
@@ -24,6 +24,11 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 | [dbatools #10905](https://github.com/dataplat/dbatools/pull/10905) | Removing agent jobs no longer outputs a stray -1 | Dec 6 · under a day |
 | [EF Core Power Tools #3580](https://github.com/ErikEJ/EFCorePowerTools/pull/3580) | Scaffolding keeps pgvector columns from PostgreSQL | Dec 6 · under a day |
 | [EF Core Power Tools #3582](https://github.com/ErikEJ/EFCorePowerTools/pull/3582) | Scaffolding works with SQL Server 2012 and 2014 again | Dec 6 · under a day |
+| [hacs_waste_collection_schedule #8385](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8385) | Use the MinRenovasjon service's new folder | Dec 10 · 2 days |
+| [hacs_waste_collection_schedule #8379](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8379) | Find calendar header and legend around the new … | Dec 10 · 3 days |
+| [hacs_waste_collection_schedule #8378](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8378) | FCC Environment: don't require the fcc_session_cookie (South Hams … | Dec 10 · 3 days |
+| [hacs_waste_collection_schedule #8377](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8377) | Fix West Oxfordshire, Cotswold and Forest of Dean … | Dec 10 · 3 days |
+| [hacs_waste_collection_schedule #8376](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8376) | Request the Particulier calendar when a contract has … | Dec 10 · 3 days |
 | [Kia UVO #2160](https://github.com/Hyundai-Kia-Connect/kia_uvo/pull/2160) | Energy sensor can show mi/kWh and other units | Dec 6 · under a day |
 | [octomind #361](https://github.com/Muvon/octomind/pull/361) | Reject an empty step role at validation time | Dec 10 · 1 day |
 | [SqlServerDsc #2500](https://github.com/dsccommunity/SqlServerDsc/pull/2500) | Detect standalone Reporting Services on the default instance | Dec 10 · 2 days |
