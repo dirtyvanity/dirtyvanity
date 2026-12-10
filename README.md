@@ -7,12 +7,13 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 ### Merged upstream
 
 <!-- merged-prs:start -->
-30 merged pull requests at 16 projects, best-known first.
+31 merged pull requests at 17 projects, best-known first.
 
 | Pull request | What changed | Merged |
 |---|---|---|
 | [Gitea #40688](https://github.com/go-gitea/gitea/pull/40688) | Label count check 36 s to 0.12 s on PostgreSQL | Dec 8 · 1 day |
 | [OrchardCore #20444](https://github.com/OrchardCMS/OrchardCore/pull/20444) | Fix shortcode picker category filtering for shortcodes without … | Dec 9 · 1 day |
+| [silverbullet #2344](https://github.com/silverbulletmd/silverbullet/pull/2344) | Highlight GNU assembler code blocks | Dec 10 · 2 days |
 | [pylint #11936](https://github.com/pylint-dev/pylint/pull/11936) | Spelling checker about 2× faster, same output | Dec 7 · under a day |
 | [pandera #2732](https://github.com/unionai-oss/pandera/pull/2732) | Raise coercion errors drop_invalid_rows can't map to rows | Dec 9 · 3 days |
 | [Pester #3093](https://github.com/pester/Pester/pull/3093) | Mocks keep nested properties through Select-Object | Dec 2 · 1 day |
