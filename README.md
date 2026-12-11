@@ -7,7 +7,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 ### Merged upstream
 
 <!-- merged-prs:start -->
-43 merged pull requests at 21 projects, best-known first.
+44 merged pull requests at 22 projects, best-known first.
 
 | Pull request | What changed | Merged |
 |---|---|---|
@@ -31,6 +31,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 | [hacs_waste_collection_schedule #8378](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8378) | FCC Environment: don't require the fcc_session_cookie (South Hams … | Dec 10 · 3 days |
 | [hacs_waste_collection_schedule #8377](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8377) | Fix West Oxfordshire, Cotswold and Forest of Dean … | Dec 10 · 3 days |
 | [hacs_waste_collection_schedule #8376](https://github.com/mampfes/hacs_waste_collection_schedule/pull/8376) | Request the Particulier calendar when a contract has … | Dec 10 · 3 days |
+| [radius #14143](https://github.com/radius-project/radius/pull/14143) | Return 400 instead of 500 for an invalid … | Dec 11 · 2 days |
 | [n42-gateway #1619](https://github.com/n42-gateway/n42-gateway/pull/1619) | Leave ingress status alone after its class moves … | Dec 11 · under a day |
 | [Kia UVO #2160](https://github.com/Hyundai-Kia-Connect/kia_uvo/pull/2160) | Energy sensor can show mi/kWh and other units | Dec 6 · under a day |
 | [octomind #361](https://github.com/Muvon/octomind/pull/361) | Reject an empty step role at validation time | Dec 10 · 1 day |
