@@ -7,7 +7,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 ### Merged upstream
 
 <!-- merged-prs:start -->
-39 merged pull requests at 19 projects, best-known first.
+40 merged pull requests at 20 projects, best-known first.
 
 | Pull request | What changed | Merged |
 |---|---|---|
@@ -42,6 +42,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 | [bazel-lib #1324](https://github.com/bazel-contrib/bazel-lib/pull/1324) | diff_test prints failure messages instead of running them as shell | Dec 9 · 1 day |
 | [bazel-lib #1322](https://github.com/bazel-contrib/bazel-lib/pull/1322) | Source-file updaters work from any directory | Dec 7 · under a day |
 | [rules_py #1727](https://github.com/aspect-build/rules_py/pull/1727) | Python test targets can override default pytest args | Dec 9 · 1 day |
+| [rstr #54](https://github.com/leapfrogonline/rstr/pull/54) | Handle atomic groups and possessive quantifiers in xeger | Dec 10 · under a day |
 | [myPyllant #173](https://github.com/signalkraft/myPyllant/pull/173) | Vaillant holidays and cooling start at the right local time | Dec 8 · 2 days |
 | [myPyllant #172](https://github.com/signalkraft/myPyllant/pull/172) | Unknown Vaillant system types no longer break loading | Dec 8 · 2 days |
 | [featrs #468](https://github.com/featrs/featrs/pull/468) | Clear fitted state when builders run after fit | Dec 9 · under a day |
