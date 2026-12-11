@@ -7,7 +7,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 ### Merged upstream
 
 <!-- merged-prs:start -->
-41 merged pull requests at 21 projects, best-known first.
+43 merged pull requests at 21 projects, best-known first.
 
 | Pull request | What changed | Merged |
 |---|---|---|
@@ -17,6 +17,8 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 | [pylint #11936](https://github.com/pylint-dev/pylint/pull/11936) | Spelling checker about 2× faster, same output | Dec 7 · under a day |
 | [pandera #2732](https://github.com/unionai-oss/pandera/pull/2732) | Raise coercion errors drop_invalid_rows can't map to rows | Dec 9 · 3 days |
 | [Pester #3093](https://github.com/pester/Pester/pull/3093) | Mocks keep nested properties through Select-Object | Dec 2 · 1 day |
+| [agda #9015](https://github.com/agda/agda/pull/9015) | Goal ranges after give account for leading whitespace | Dec 11 · under a day |
+| [agda #9014](https://github.com/agda/agda/pull/9014) | Do not report cached warnings that are turned … | Dec 11 · under a day |
 | [agda #9010](https://github.com/agda/agda/pull/9010) | Only turn quot/rem into Word64 ops when both … | Dec 10 · under a day |
 | [dbatools #10910](https://github.com/dataplat/dbatools/pull/10910) | Unicode job names no longer remove the wrong agent job | Dec 7 · 1 day |
 | [dbatools #10913](https://github.com/dataplat/dbatools/pull/10913) | Similar-table search no longer misses Unicode names | Dec 7 · under a day |
