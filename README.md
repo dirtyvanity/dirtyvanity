@@ -9,7 +9,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 <!-- merged-prs:start -->
 [Merged fixes](https://github.com/dirtyvanity) · [Track record](https://dirtyvanity-pbc.github.io/oss-contributions/) · [Bug stories](https://dirtyvanity-pbc.github.io/oss-contributions/blog/) · [How it's made](https://github.com/dirtyvanity-pbc)
 
-45 merged pull requests at 23 projects, best-known first.
+46 merged pull requests at 24 projects, best-known first.
 
 | Pull request | What changed | Merged |
 |---|---|---|
@@ -37,6 +37,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 | [n42-gateway #1619](https://github.com/n42-gateway/n42-gateway/pull/1619) | Leave ingress status alone after its class moves … | Dec 11 · under a day |
 | [Kia UVO #2160](https://github.com/Hyundai-Kia-Connect/kia_uvo/pull/2160) | Energy sensor can show mi/kWh and other units | Dec 6 · under a day |
 | [pymssql #1039](https://github.com/pymssql/pymssql/pull/1039) | Send the bound value of fixed-length output parameters | Dec 11 · 5 days |
+| [rules_python #4614](https://github.com/bazel-contrib/rules_python/pull/4614) | Generate pip_parse packages on Windows ARM64 hosts | Dec 11 · 2 days |
 | [octomind #361](https://github.com/Muvon/octomind/pull/361) | Reject an empty step role at validation time | Dec 10 · 1 day |
 | [SqlServerDsc #2500](https://github.com/dsccommunity/SqlServerDsc/pull/2500) | Detect standalone Reporting Services on the default instance | Dec 10 · 2 days |
 | [SqlServerDsc #2507](https://github.com/dsccommunity/SqlServerDsc/pull/2507) | Return cluster values for an Analysis Services-only failover … | Dec 10 · 1 day |
