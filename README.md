@@ -7,6 +7,8 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 ### Merged upstream
 
 <!-- merged-prs:start -->
+[Merged fixes](https://github.com/dirtyvanity) · [Track record](https://dirtyvanity-pbc.github.io/oss-contributions/) · [Bug stories](https://dirtyvanity-pbc.github.io/oss-contributions/blog/) · [How it's made](https://github.com/dirtyvanity-pbc)
+
 45 merged pull requests at 23 projects, best-known first.
 
 | Pull request | What changed | Merged |
