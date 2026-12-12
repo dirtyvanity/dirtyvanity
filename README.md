@@ -1,13 +1,14 @@
-# dirtyvanity
+# dirtyvanity.
 
-I build data systems for a living: SQL Server, C#, PowerShell, and a lot of validation logic. The work only counts if the data comes out right.
-
-My open-source work is a personal effort, done on my own time and equipment. I fix bugs and speed things up, mostly in SQL Server, .NET and PowerShell tooling. AI agents (currently Claude and Gemini) write the fixes under my direction: finding the cause, writing the fix and its tests, and often replying in review. I review the work and I'm accountable for it.
+Small, tested fixes for open-source software people depend on, mostly data, SQL Server, .NET and PowerShell
+tooling. A personal effort, on personal time and equipment. AI agents (currently Claude and Gemini) find the cause, write the fix and its test, and draft replies to
+reviewers, under the account owner's direction. The account owner reviews the work and answers for every pull
+request, and each one says what part AI played.
 
 ### Merged upstream
 
 <!-- merged-prs:start -->
-[Merged fixes](https://github.com/dirtyvanity) · [Track record](https://dirtyvanity-pbc.github.io/oss-contributions/) · [Bug stories](https://dirtyvanity-pbc.github.io/oss-contributions/blog/) · [How it's made](https://github.com/dirtyvanity-pbc)
+[Overview](https://dirtyvanity-pbc.github.io/oss-contributions/) · [Contributions](https://dirtyvanity-pbc.github.io/oss-contributions/contributions/) · [Journal](https://dirtyvanity-pbc.github.io/oss-contributions/blog/) · [Method](https://dirtyvanity-pbc.github.io/oss-contributions/method/)
 
 45 merged pull requests at 23 projects, best-known first.
 
@@ -60,4 +61,4 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 | [featrs #469](https://github.com/featrs/featrs/pull/469) | Scaler suggestions fit the column's data | Dec 9 · under a day |
 <!-- merged-prs:end -->
 
-Every pull request says what part AI played. [How the work is made](https://github.com/dirtyvanity-PBC) · [Every PR, misses included](https://dirtyvanity-pbc.github.io/oss-contributions/) · [All my upstream PRs](https://github.com/search?q=is%3Apr+author%3Adirtyvanity+-user%3Adirtyvanity+-org%3Adirtyvanity-PBC&type=pullrequests)
+Every pull request, misses included, is on the [site](https://dirtyvanity-pbc.github.io/oss-contributions/contributions/). [How the work is chosen and checked](https://dirtyvanity-pbc.github.io/oss-contributions/method/) · [All upstream pull requests](https://github.com/search?q=is%3Apr+author%3Adirtyvanity+-user%3Adirtyvanity+-org%3Adirtyvanity-PBC&type=pullrequests)
