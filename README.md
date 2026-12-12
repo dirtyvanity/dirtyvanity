@@ -7,7 +7,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 ### Merged upstream
 
 <!-- merged-prs:start -->
-44 merged pull requests at 22 projects, best-known first.
+45 merged pull requests at 23 projects, best-known first.
 
 | Pull request | What changed | Merged |
 |---|---|---|
@@ -34,6 +34,7 @@ My open-source work is a personal effort, done on my own time and equipment. I f
 | [radius #14143](https://github.com/radius-project/radius/pull/14143) | Return 400 instead of 500 for an invalid … | Dec 11 · 2 days |
 | [n42-gateway #1619](https://github.com/n42-gateway/n42-gateway/pull/1619) | Leave ingress status alone after its class moves … | Dec 11 · under a day |
 | [Kia UVO #2160](https://github.com/Hyundai-Kia-Connect/kia_uvo/pull/2160) | Energy sensor can show mi/kWh and other units | Dec 6 · under a day |
+| [pymssql #1039](https://github.com/pymssql/pymssql/pull/1039) | Send the bound value of fixed-length output parameters | Dec 11 · 5 days |
 | [octomind #361](https://github.com/Muvon/octomind/pull/361) | Reject an empty step role at validation time | Dec 10 · 1 day |
 | [SqlServerDsc #2500](https://github.com/dsccommunity/SqlServerDsc/pull/2500) | Detect standalone Reporting Services on the default instance | Dec 10 · 2 days |
 | [SqlServerDsc #2507](https://github.com/dsccommunity/SqlServerDsc/pull/2507) | Return cluster values for an Analysis Services-only failover … | Dec 10 · 1 day |
