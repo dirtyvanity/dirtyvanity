@@ -1,6 +1,6 @@
 # dirtyvanity.
 
-Small, tested fixes to open-source software. AI agents (Claude and Gemini) write them, and every pull request
+Small, tested fixes to open-source software. AI agents (Claude, OpenAI Codex and Google Gemini) write them, and every pull request
 says so. A personal effort, on personal time and equipment.
 
 <!-- merged-prs:start -->
