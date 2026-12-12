@@ -1,9 +1,9 @@
 # dirtyvanity.
 
 Small, tested fixes for open-source software people depend on, mostly data, SQL Server, .NET and PowerShell
-tooling. A personal effort, on personal time and equipment. AI agents (currently Claude and Gemini) find the cause, write the fix and its test, and draft replies to
-reviewers, under the account owner's direction. The account owner reviews the work and answers for every pull
-request, and each one says what part AI played.
+tooling. A personal effort, on personal time and equipment. AI agents (currently Claude and Gemini) find the cause,
+write the fix and its test, and draft replies to reviewers. The account owner directs the work, reviews it and
+answers for every pull request, and each one says what part AI played.
 
 ### Merged upstream
 
