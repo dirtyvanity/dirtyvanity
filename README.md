@@ -1,9 +1,11 @@
 # dirtyvanity.
 
-I'm John. I run dirtyvanity in my spare time. I use Claude and OpenAI Codex to write and test fixes for bugs that open-source maintainers want help with. Each pull request says where AI was involved.
+Independent open-source engineering.
 
-I keep a public record of what merged, what didn't and what we changed after feedback from maintainers.
+We contribute fixes and features to existing projects, working from maintainer requests and confirmed issues. We use Claude and OpenAI Codex to write and test changes, and disclose their involvement in each pull request.
+
+We keep a public record of what merged, what didn't and what we changed after maintainer feedback.
 
 <!-- merged-prs:start -->
-**[The work, the bugs behind it, and how it's done →](https://dirtyvanity-pbc.github.io/oss-contributions/)**
+**[Contributions, engineering notes and how we work](https://dirtyvanity.com)**
 <!-- merged-prs:end -->
